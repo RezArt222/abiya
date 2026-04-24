@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  --color-brand-50: #FAF9F6;
+  --color-brand-100: #F2EDE4;
+  --color-brand-200: #E5E2DA;
+  --color-brand-300: #E8E1D5;
+  --color-brand-400: #F5F2F0;
+  --color-brand-500: #D4A373;
+  --color-brand-600: #E8C29E;
+  --color-brand-800: #6B7280;
+  --color-brand-900: #1A1A1A;
+}
+
+body {
+  background-color: var(--color-brand-50);
+  color: var(--color-brand-900);
+}
